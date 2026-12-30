@@ -1,0 +1,3 @@
+*.pkt binary
+*.pdf binary
+*.md text eol=lf
